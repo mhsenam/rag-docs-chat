@@ -18,7 +18,11 @@ export const metadata: Metadata = {
     "Chat with a documentation set and get answers with clickable sources for every claim.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
     <html
       lang="en"

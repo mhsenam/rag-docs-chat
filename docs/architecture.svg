@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" role="img" aria-label="How rag-docs-chat works">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill:#1f2937; stroke:#4b5563; stroke-width:1.5; }
+    .t { fill:#f3f4f6; font-size:14px; font-weight:600; }
+    .s { fill:#9ca3af; font-size:12px; }
+    .arr { stroke:#7dd3fc; stroke-width:1.5; fill:none; marker-end:url(#a); }
+  </style>
+
+  <rect class="box" x="16" y="24" width="150" height="64" rx="10"/>
+  <text class="t" x="91" y="50" text-anchor="middle">Your question</text>
+  <text class="s" x="91" y="70" text-anchor="middle">POST /api/chat</text>
+
+  <rect class="box" x="222" y="24" width="150" height="64" rx="10"/>
+  <text class="t" x="297" y="50" text-anchor="middle">Retrieval</text>
+  <text class="s" x="297" y="70" text-anchor="middle">top-k chunks</text>
+
+  <path class="arr" d="M166 56 H222"/>
+
+  <path class="arr" d="M372 44 H428"/>
+  <path class="arr" d="M372 68 V112 H428"/>
+
+  <rect class="box" x="428" y="12" width="316" height="56" rx="10"/>
+  <text class="t" x="586" y="38" text-anchor="middle">Supabase pgvector (keys set)</text>
+  <text class="s" x="586" y="56" text-anchor="middle">embed query → match_chunks RPC</text>
+
+  <rect class="box" x="428" y="84" width="316" height="56" rx="10"/>
+  <text class="t" x="586" y="110" text-anchor="middle">In-memory TF-IDF (demo)</text>
+  <text class="s" x="586" y="128" text-anchor="middle">cosine similarity over seeded chunks</text>
+
+  <path class="arr" d="M586 68 V158"/>
+  <path class="arr" d="M586 140 V158"/>
+  <path class="arr" d="M586 158 H400 V182"/>
+
+  <rect class="box" x="280" y="182" width="240" height="64" rx="10"/>
+  <text class="t" x="400" y="208" text-anchor="middle">Answer, grounded in chunks</text>
+  <text class="s" x="400" y="228" text-anchor="middle">gpt-4o-mini, or mockAnswer in demo</text>
+
+  <path class="arr" d="M400 246 V272"/>
+
+  <rect class="box" x="16" y="272" width="728" height="56" rx="10"/>
+  <text class="t" x="380" y="296" text-anchor="middle">Chat UI — streamed answer, citations you can click</text>
+  <text class="s" x="380" y="314" text-anchor="middle">clicking [1] scrolls to the source chunk and highlights it, with a relevance score</text>
+</svg>
